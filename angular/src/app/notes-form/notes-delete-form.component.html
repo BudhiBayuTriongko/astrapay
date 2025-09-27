@@ -1,0 +1,17 @@
+<div class="card my-5">
+  <div class="card-body">
+    <form (ngSubmit)="onDelete(notes.id)" #notesForm="ngForm">
+      <div class="form-group 3">
+        <label for="id">Id</label>
+        <input type="text" [(ngModel)]="notes.id" 
+          class="form-control" 
+          id="id" 
+          name="id" 
+          placeholder="Enter your id"
+          required #id="ngModel">
+      </div>
+      <button type="submit" [disabled]="!notesForm.form.valid" 
+        class="btn btn-info">Delete</button>
+    </form>
+  </div>
+</div>
